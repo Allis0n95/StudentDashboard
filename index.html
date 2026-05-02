@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Student Dashboard</h1>
+  </header>
+
+  <main>
+    <!-- Form -->
+    <form id="assignment-form">
+      <input type="text" id="title" placeholder="Assignment Name" required>
+
+      <select id="type">
+        <option value="Homework">Homework</option>
+        <option value="Essay">Essay</option>
+        <option value="Quiz">Quiz</option>
+        <option value="Exam">Exam</option>
+        <option value="Project">Project</option>
+      </select>
+
+      <input type="date" id="due-date" required>
+
+      <select id="status">
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- Filter -->
+    <section class="filter-section">
+      <label for="filter">Filter:</label>
+      <select id="filter">
+        <option value="All">All</option>
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+    </section>
+
+    <!-- Dashboard List -->
+    <section>
+      <h2>Assignments</h2>
+      <ul id="assignment-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
